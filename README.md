@@ -2,11 +2,14 @@
 Interactive playground for LL(1), LR(0), SLR(1), CLR(1), and LALR(1) parser construction and evaluation.
 
 Quick start
+
 python -m venv .venv
 .venv\Scripts\activate  # or source .venv/bin/activate on Unix
 pip install -r requirements.txt
 python app.py
+
 Features
+
 Grammar definition with epsilon (ε) and custom start symbol
 FIRST and FOLLOW computation
 LL(1) parse table generation
